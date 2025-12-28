@@ -1,0 +1,7 @@
+.env
+.venv
+venv/
+ENV/
+env/
+tutorial_data/
+node_modules/
